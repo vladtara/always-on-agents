@@ -1,0 +1,22 @@
+07.12 | Tria, колега
+– Tria знає workspace, його сервіси та зв'язки між ними, минулі issue і висновки, які команда з них зробила
+– Tria першою повідомляє, коли issue відкривається або розв'язується, і називає ймовірну причину на основі того, що workspace бачив раніше
+– У чаті workspace можна згадати @tria, і відповідь побачить уся кімната, або звернутися до Tria голосом; перед будь-якою зміною Tria запитує підтвердження
+– Як знання зростає з кожним issue, та месенджер, на якому все це працює
+Gemini Live voice · Continuwuity · Matrix · Workspace chat
+
+– AI Gateway / Framework / Evals
+
+   ◦ Substrate spec:
+
+   ◦  Targets: 100ms, 1B, 1K wps
+
+   ◦  Control plane: ax, kagent, sdk
+
+   ◦  Authentication of an ATE spot
+
+   ◦  Spots Out! - bench your agents
+
+   ◦  Anth Wi use case
+
+   ◦ Runtime types: pod, ate, managed

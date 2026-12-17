@@ -1,0 +1,20 @@
+09.12 | Spot, агент always-on
+– Spot стежить за вашою інфраструктурою через Triage і продовжує працювати, поки вас немає
+– Це harness, що поєднує пам'ять, інструменти, навички та пісочницю, з конекторами до Kubernetes, моніторингу, хмарних сервісів, месенджерів і MCP
+– Модель можна замінити, а harness зберігає ідентичність агента
+– Кожен spot працює у власній пісочниці на Agent Substrate як актор: у разі простою він призупиняється, зберігає snapshot і відновлюється з усіма завданнями та діалогом
+– Як середовище виконання spot використовує Claude Code: постійну сесію з інструментами Triage через MCP
+
+– Dark factory backbone - Temporal
+– Runtime control plane: AX, AX Studio
+– X-ray policy is a new HITL
+– Temporal workflow patterns
+
+
+Посилання та матеріали Temporal:
+ 
+https://docs.temporal.io/design-patterns/
+https://www.youtube.com/watch?v=PCZghg9ySrY
+
+Demo - репо та спека:
+https://github.com/den-vasyliev/abox/tree/feat/temporal-demo

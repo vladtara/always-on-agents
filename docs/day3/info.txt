@@ -1,0 +1,14 @@
+04.12 | Xray, пам'ять для будь-якого агента
+– Спостереження агента та його висновки зберігаються як комірки пам'яті: за ними можна шукати за змістом, вони входять до живого графа, консолідуються циклами reflection та knowledge і вилучаються, коли втрачають актуальність
+– Структура пам'яті відповідає CoALA: issue і події як епізоди, факти й патерни як знання, скомпільовані правила як процедури
+– Через MCP xray надає будь-якому агенту операції recall, remember і forget
+– Граф коду будується за допомогою Tree-sitter
+CoALA memory · HNSW · Tree-sitter · MCP
+
+Специфікація xray: https://triageagent.dev/xray/spec.html
+CoALA: https://arxiv.org/pdf/2309.02427
+HNSW: https://www.pinecone.io/learn/series/faiss/hnsw/
+FAISS: https://www.pinecone.io/learn/series/faiss/
+MoE: https://huggingface.co/blog/moe
+Tree-Sitter: https://tree-sitter.github.io/tree-sitter/
+Abox: https://github.com/den-vasyliev/abox/tree/kagent-1.0

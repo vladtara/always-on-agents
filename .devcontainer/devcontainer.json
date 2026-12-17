@@ -1,0 +1,14 @@
+{
+  "name": "Always-on Agents",
+  "image": "mcr.microsoft.com/devcontainers/universal:noble",
+  "hostRequirements": {
+    "cpus": 4,
+    "memory": "16gb"
+  },
+  "portsAttributes": {
+    "8090": { "label": "alwayson" },
+    "8080": { "label": "AX Studio" },
+    "8233": { "label": "Temporal" },
+    "8001": { "label": "Ego" }
+  }
+}
