@@ -1,0 +1,15 @@
+{
+  "command": "cluster report in 5 min",
+  "task": "lab04-d9c0fc22",
+  "scheduled": "2026-12-17T14:34:16+00:00",
+  "due": "2026-12-17T14:39:16+00:00",
+  "states": [
+    "Suspended",
+    "Running",
+    "Suspended"
+  ],
+  "triggered": "2026-12-17T14:39:16+00:00",
+  "observed": "2026-12-17T14:39:19+00:00",
+  "report": "nodes=3 ready=3 pods=49 running=46 pending=0 failed=0 succeeded=3",
+  "finished": "2026-12-17T14:39:19+00:00"
+}

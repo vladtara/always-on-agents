@@ -1,0 +1,51 @@
+{
+  "checkpoint": {
+    "states": [
+      "Running",
+      "Suspended",
+      "Running"
+    ],
+    "marker_restored": true
+  },
+  "studio": {
+    "states": {
+      "alwayson": "TASK_STATE_RUNNING",
+      "lab04-ceb1c0e5": "TASK_STATE_SUSPENDED",
+      "lab04-d9c0fc22": "TASK_STATE_SUSPENDED",
+      "simple-task": "TASK_STATE_RUNNING"
+    },
+    "simple-task stdout": "test",
+    "actor_tools": {
+      "xray": 12,
+      "k8s": 15,
+      "gh": 27
+    }
+  },
+  "deployment_tools": {
+    "xray": 12,
+    "k8s": 15,
+    "gh": 1
+  },
+  "namespaces_list": [
+    "alwayson",
+    "ax-system",
+    "ate-system",
+    "xray"
+  ],
+  "get_file_contents": {
+    "url": "https://raw.githubusercontent.com/den-vasyliev/abox/e5ee3968ec8513e5c064afd7fb1c461a049d31c3/releases/alwayson.yaml",
+    "sha256": "cf3d9a1cdc1185d65a519c2c77e2dfb021f8075eb21faa224e42306426d072a8"
+  },
+  "memory": {
+    "alwayson": [
+      "remember",
+      "recall",
+      "forget"
+    ],
+    "alwayson-ate": [
+      "remember",
+      "recall",
+      "forget"
+    ]
+  }
+}

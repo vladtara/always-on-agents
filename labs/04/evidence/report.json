@@ -1,0 +1,20 @@
+{
+  "command": "cluster report in 5 min",
+  "task": "lab04-ceb1c0e5",
+  "scheduled": "2026-12-17T14:36:36+00:00",
+  "due": "2026-12-17T14:41:36+00:00",
+  "states": [
+    "Suspended",
+    "Running",
+    "Suspended"
+  ],
+  "triggered": "2026-12-17T14:41:36+00:00",
+  "observed": "2026-12-17T14:41:36+00:00",
+  "report": "nodes=3 ready=3 pods=49 running=46 pending=0 failed=0 succeeded=3",
+  "finished": "2026-12-17T14:41:37+00:00",
+  "xray": {
+    "request": "ax-request-04fb9fd8",
+    "result": "ax-result-04fb9fd8",
+    "verified": true
+  }
+}
