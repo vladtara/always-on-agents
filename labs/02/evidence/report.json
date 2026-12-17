@@ -1,0 +1,38 @@
+{
+  "k8s": {
+    "context": "kind-aoa-lab02",
+    "namespace": "ate-system",
+    "deployment": "ate-controller",
+    "image": "ghcr.io/kagent-dev/substrate/atecontroller:1.0.1",
+    "pods": [
+      {
+        "name": "ate-controller-6568b88776-k4jwn",
+        "waiting": "ImagePullBackOff",
+        "warnings": [
+          "Failed"
+        ]
+      }
+    ]
+  },
+  "github": {
+    "source": "https://raw.githubusercontent.com/den-vasyliev/abox/b29cb3beda905af1594107a5eadd5c197cf3ea29/releases/substrate.yaml",
+    "chart": "oci://ghcr.io/kagent-dev/substrate/helm/substrate",
+    "version": "1.0.1",
+    "image": "ghcr.io/kagent-dev/substrate/atecontroller:v1.0.1"
+  },
+  "ghcr": {
+    "ghcr.io/kagent-dev/substrate/atecontroller:v1.0.1": {
+      "http": 200,
+      "digest": "sha256:7a535bc5fe22e4db18d7444ecb2d4da9c5d344e69383ca79347932790b724829",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ]
+    },
+    "ghcr.io/kagent-dev/substrate/atecontroller:1.0.1": {
+      "http": 404,
+      "error": "MANIFEST_UNKNOWN"
+    }
+  },
+  "verdict": "manifest_unknown"
+}

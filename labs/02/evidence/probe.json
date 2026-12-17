@@ -1,0 +1,6 @@
+{
+  "image": "ghcr.io/kagent-dev/substrate/atecontroller:v1.0.1",
+  "imageID": "ghcr.io/kagent-dev/substrate/atecontroller@sha256:7a535bc5fe22e4db18d7444ecb2d4da9c5d344e69383ca79347932790b724829",
+  "phase": "Succeeded",
+  "exitCode": 0
+}

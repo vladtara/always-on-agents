@@ -3,6 +3,7 @@
 ## Лабораторні роботи
 
 - [№1. Runtime, harness і workflow](labs/01/README.md) · [PDF для завантаження](labs/01/lab-01.pdf)
+- [№2. Агент із Kubernetes і GitHub MCP](labs/02/README.md) · [PDF для завантаження](labs/02/lab-02.pdf)
 
 ## GitHub Codespaces
 
