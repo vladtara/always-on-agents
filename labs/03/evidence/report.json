@@ -1,0 +1,54 @@
+{
+  "admin_tools_per_tenant": [
+    "tenant_create",
+    "agent_create"
+  ],
+  "http_status": {
+    "anonymous": 401,
+    "A_to_B": 401,
+    "B_to_A": 401,
+    "agent_to_admin": 401
+  },
+  "before": {
+    "A": [
+      "calendar",
+      "image-probe",
+      "pull-failure"
+    ],
+    "B": [
+      "private"
+    ]
+  },
+  "analysis": {
+    "query": "atecontroller Kubernetes image pull failure and verified container image",
+    "ranked": [
+      "pull-failure",
+      "image-probe",
+      "calendar"
+    ],
+    "verdict": "missing_v_prefix",
+    "failed": "ghcr.io/kagent-dev/substrate/atecontroller:1.0.1",
+    "verified": "ghcr.io/kagent-dev/substrate/atecontroller:v1.0.1"
+  },
+  "after_forget": {
+    "A": [
+      "calendar",
+      "image-probe"
+    ],
+    "B": [
+      "private"
+    ]
+  },
+  "repeat_analysis": {
+    "query": "atecontroller Kubernetes image pull failure and verified container image",
+    "ranked": [
+      "image-probe",
+      "calendar"
+    ],
+    "verdict": "insufficient_evidence"
+  },
+  "final_note_count": {
+    "A": 0,
+    "B": 0
+  }
+}
