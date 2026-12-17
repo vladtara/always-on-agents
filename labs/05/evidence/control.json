@@ -1,0 +1,128 @@
+{
+  "workflow_id": "demo-web-lab05",
+  "run_id": "01a28498-d65d-7eba-9886-c2c9f298025a",
+  "history": [
+    {
+      "id": 1,
+      "event": "WORKFLOW_EXECUTION_STARTED",
+      "time": "2026-12-17T15:22:18.589965812Z"
+    },
+    {
+      "id": 3,
+      "event": "WORKFLOW_TASK_STARTED",
+      "time": "2026-12-17T15:22:18.621429237Z",
+      "worker": "lab05-start"
+    },
+    {
+      "id": 5,
+      "event": "ACTIVITY_TASK_SCHEDULED",
+      "time": "2026-12-17T15:22:18.632411720Z"
+    },
+    {
+      "id": 6,
+      "event": "ACTIVITY_TASK_STARTED",
+      "time": "2026-12-17T15:22:18.632602142Z"
+    },
+    {
+      "id": 7,
+      "event": "ACTIVITY_TASK_COMPLETED",
+      "time": "2026-12-17T15:22:18.855450835Z"
+    },
+    {
+      "id": 9,
+      "event": "WORKFLOW_TASK_STARTED",
+      "time": "2026-12-17T15:22:18.861141800Z",
+      "worker": "lab05-start"
+    },
+    {
+      "id": 11,
+      "event": "TIMER_STARTED",
+      "time": "2026-12-17T15:22:18.866816155Z",
+      "seconds": 60
+    },
+    {
+      "id": 12,
+      "event": "TIMER_FIRED",
+      "time": "2026-12-17T15:23:18.869107157Z"
+    },
+    {
+      "id": 14,
+      "event": "WORKFLOW_TASK_STARTED",
+      "time": "2026-12-17T15:23:19.266084425Z",
+      "worker": "lab05-finish"
+    },
+    {
+      "id": 16,
+      "event": "ACTIVITY_TASK_SCHEDULED",
+      "time": "2026-12-17T15:23:19.277744158Z"
+    },
+    {
+      "id": 17,
+      "event": "ACTIVITY_TASK_STARTED",
+      "time": "2026-12-17T15:23:19.277877043Z"
+    },
+    {
+      "id": 18,
+      "event": "ACTIVITY_TASK_COMPLETED",
+      "time": "2026-12-17T15:23:19.507634878Z"
+    },
+    {
+      "id": 20,
+      "event": "WORKFLOW_TASK_STARTED",
+      "time": "2026-12-17T15:23:19.512837603Z",
+      "worker": "lab05-finish"
+    },
+    {
+      "id": 22,
+      "event": "WORKFLOW_EXECUTION_COMPLETED",
+      "time": "2026-12-17T15:23:19.518512298Z"
+    }
+  ],
+  "after": {
+    "image": "nginx:1.27",
+    "issues": [
+      {
+        "blast_radius": 0.6,
+        "closed_at": "2026-12-17T15:22:30Z",
+        "first_seen": "2026-12-17T15:22:17Z",
+        "issue_id": "iss-7",
+        "severity": "critical",
+        "status": "closed"
+      }
+    ],
+    "observed": "2026-12-17T15:23:19+00:00",
+    "ready": true,
+    "ready_replicas": 1,
+    "reason": "ComponentsReady",
+    "waiting": []
+  },
+  "before": {
+    "image": "nginx:no-such-tag",
+    "issues": [
+      {
+        "blast_radius": 0.6,
+        "first_seen": "2026-12-17T15:22:17Z",
+        "issue_id": "iss-7",
+        "severity": "critical",
+        "status": "open"
+      }
+    ],
+    "observed": "2026-12-17T15:22:18+00:00",
+    "ready": false,
+    "ready_replicas": 0,
+    "reason": "ComponentsNotReady",
+    "waiting": [
+      "ErrImagePull"
+    ]
+  },
+  "verdict": "recovered",
+  "verification": {
+    "server_pods": [
+      "temporal-fdfbfd9d-9fjxh",
+      "temporal-7d8c75d94d-cbmj7"
+    ],
+    "same_run": true,
+    "timer_elapsed_seconds": 60.002,
+    "replay": "passed"
+  }
+}

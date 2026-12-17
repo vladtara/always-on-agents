@@ -1,0 +1,50 @@
+{
+  "issues": [
+    {
+      "issue_id": "iss-10",
+      "first_seen": "2026-12-17T15:19:48Z",
+      "status": "open",
+      "events": [
+        "demo-web-6768749f44-ttsgx.18f2135786583db0",
+        "demo-web-6768749f44-ttsgx.18f21357936f9fbf",
+        "demo-web-6768749f44-ttsgx.18f21357865b12f8"
+      ]
+    },
+    {
+      "issue_id": "iss-8",
+      "first_seen": "2026-12-17T15:14:28Z",
+      "status": "closed",
+      "events": [
+        "demo-web-6768749f44-ttsgx.18f2135786583db0",
+        "demo-web-6768749f44-ttsgx.18f21357865b12f8",
+        "demo-web-6768749f44-ttsgx.18f21357936f9fbf"
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "event": "demo-web-6768749f44-ttsgx.18f2135786583db0",
+      "pod": "demo-web-6768749f44-ttsgx",
+      "count": 3,
+      "firstTimestamp": "2026-12-17T15:14:27Z",
+      "lastTimestamp": "2026-12-17T15:15:08Z",
+      "reason": "Failed"
+    },
+    {
+      "event": "demo-web-6768749f44-ttsgx.18f21357865b12f8",
+      "pod": "demo-web-6768749f44-ttsgx",
+      "count": 3,
+      "firstTimestamp": "2026-12-17T15:14:27Z",
+      "lastTimestamp": "2026-12-17T15:15:08Z",
+      "reason": "Failed"
+    },
+    {
+      "event": "demo-web-6768749f44-ttsgx.18f21357936f9fbf",
+      "pod": "demo-web-6768749f44-ttsgx",
+      "count": 3,
+      "firstTimestamp": "2026-12-17T15:14:28Z",
+      "lastTimestamp": "2026-12-17T15:15:23Z",
+      "reason": "Failed"
+    }
+  ]
+}

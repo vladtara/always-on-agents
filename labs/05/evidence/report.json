@@ -1,0 +1,135 @@
+{
+  "workflow_id": "demo-web-lab05",
+  "run_id": "01a28492-5dd8-71ef-a12a-d35765a10998",
+  "history": [
+    {
+      "id": 1,
+      "event": "WORKFLOW_EXECUTION_STARTED",
+      "time": "2026-12-17T15:15:14.520127320Z"
+    },
+    {
+      "id": 3,
+      "event": "WORKFLOW_TASK_STARTED",
+      "time": "2026-12-17T15:15:14.547591550Z",
+      "worker": "lab05-start"
+    },
+    {
+      "id": 5,
+      "event": "ACTIVITY_TASK_SCHEDULED",
+      "time": "2026-12-17T15:15:14.567024187Z"
+    },
+    {
+      "id": 6,
+      "event": "ACTIVITY_TASK_STARTED",
+      "time": "2026-12-17T15:15:14.567278936Z"
+    },
+    {
+      "id": 7,
+      "event": "ACTIVITY_TASK_COMPLETED",
+      "time": "2026-12-17T15:15:14.788665143Z"
+    },
+    {
+      "id": 9,
+      "event": "WORKFLOW_TASK_STARTED",
+      "time": "2026-12-17T15:15:14.792753963Z",
+      "worker": "lab05-start"
+    },
+    {
+      "id": 11,
+      "event": "TIMER_STARTED",
+      "time": "2026-12-17T15:15:14.799596783Z",
+      "seconds": 300
+    },
+    {
+      "id": 12,
+      "event": "TIMER_FIRED",
+      "time": "2026-12-17T15:20:14.801375007Z"
+    },
+    {
+      "id": 14,
+      "event": "WORKFLOW_TASK_STARTED",
+      "time": "2026-12-17T15:20:15.316789725Z",
+      "worker": "lab05-finish"
+    },
+    {
+      "id": 16,
+      "event": "ACTIVITY_TASK_SCHEDULED",
+      "time": "2026-12-17T15:20:15.327521467Z"
+    },
+    {
+      "id": 17,
+      "event": "ACTIVITY_TASK_STARTED",
+      "time": "2026-12-17T15:20:15.327654773Z"
+    },
+    {
+      "id": 18,
+      "event": "ACTIVITY_TASK_COMPLETED",
+      "time": "2026-12-17T15:20:15.552695238Z"
+    },
+    {
+      "id": 20,
+      "event": "WORKFLOW_TASK_STARTED",
+      "time": "2026-12-17T15:20:15.556863275Z",
+      "worker": "lab05-finish"
+    },
+    {
+      "id": 22,
+      "event": "WORKFLOW_EXECUTION_COMPLETED",
+      "time": "2026-12-17T15:20:15.562085415Z"
+    }
+  ],
+  "after": {
+    "image": "nginx:1.27",
+    "issues": [
+      {
+        "blast_radius": 0.6,
+        "first_seen": "2026-12-17T15:19:48Z",
+        "issue_id": "iss-10",
+        "severity": "critical",
+        "status": "open"
+      },
+      {
+        "blast_radius": 0.6,
+        "closed_at": "2026-12-17T15:15:32Z",
+        "first_seen": "2026-12-17T15:14:28Z",
+        "issue_id": "iss-8",
+        "severity": "critical",
+        "status": "closed"
+      }
+    ],
+    "observed": "2026-12-17T15:20:15+00:00",
+    "ready": true,
+    "ready_replicas": 1,
+    "reason": "ComponentsReady",
+    "waiting": []
+  },
+  "before": {
+    "image": "nginx:no-such-tag",
+    "issues": [
+      {
+        "blast_radius": 0.6,
+        "first_seen": "2026-12-17T15:14:28Z",
+        "issue_id": "iss-8",
+        "severity": "critical",
+        "status": "open"
+      }
+    ],
+    "observed": "2026-12-17T15:15:14+00:00",
+    "ready": false,
+    "ready_replicas": 0,
+    "reason": "ComponentsNotReady",
+    "waiting": [
+      "ImagePullBackOff"
+    ]
+  },
+  "verdict": "attention",
+  "verification": {
+    "server_pods": [
+      "temporal-fdfbfd9d-4d868",
+      "temporal-677574f758-2t5rm"
+    ],
+    "same_run": true,
+    "timer_elapsed_seconds": 300.002,
+    "replay": "passed"
+  }
+}

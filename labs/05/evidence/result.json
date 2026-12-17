@@ -1,0 +1,31 @@
+{
+  "title": "lab05-01a28492-5dd8-71ef-a12a-d35765a10998-result",
+  "recalled": true,
+  "service": "demo-web",
+  "verdict": "attention",
+  "status": {
+    "image": "nginx:1.27",
+    "issues": [
+      {
+        "blast_radius": 0.6,
+        "first_seen": "2026-12-17T15:19:48Z",
+        "issue_id": "iss-10",
+        "severity": "critical",
+        "status": "open"
+      },
+      {
+        "blast_radius": 0.6,
+        "closed_at": "2026-12-17T15:15:32Z",
+        "first_seen": "2026-12-17T15:14:28Z",
+        "issue_id": "iss-8",
+        "severity": "critical",
+        "status": "closed"
+      }
+    ],
+    "observed": "2026-12-17T15:20:15+00:00",
+    "ready": true,
+    "ready_replicas": 1,
+    "reason": "ComponentsReady",
+    "waiting": []
+  }
+}
